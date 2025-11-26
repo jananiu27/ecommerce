@@ -1,0 +1,19 @@
+
+
+.orderImg {
+    width: 100%;
+    min-width: 1192px;
+    margin: auto;
+    display: block;
+    object-fit: cover;
+    overflow: hidden;
+}
+.slick-slider {
+  overflow: hidden;
+}
+
+.slick-list {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}

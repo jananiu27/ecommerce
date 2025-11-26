@@ -1,0 +1,16 @@
+.product_card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container_grid{
+    display: flex;
+    align-items: center;
+}
+
+.displayP{
+    display: flex;
+    justify-content: space-between;
+}

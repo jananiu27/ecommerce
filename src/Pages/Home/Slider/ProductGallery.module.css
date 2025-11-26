@@ -1,0 +1,29 @@
+.Categories{
+    display: flex;
+    column-gap: 40px;
+    justify-content: space-around;
+    padding:15px 100px 0px;
+    margin: 10px 10px 10px 10px;
+   background-color: white;
+   align-items: center;
+   justify-content: center;
+}
+div .items{
+    text-align: center;
+}
+
+.Categories h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+h4:hover{
+    color: rgb(42, 85, 229);
+}
+.arrowIcon{
+    transition: transform 0.3s ease;
+}
+
+.arrowIcon.rotate{
+    transform: rotate(180deg);
+}

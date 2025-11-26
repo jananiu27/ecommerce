@@ -1,0 +1,31 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(221, 191, 249);
+    margin: 0;
+    padding: 5px 10px;
+}
+#logo img{
+    margin-left: 100px;
+    border-radius: 50px;
+}
+.menu{
+    display: flex;
+    gap: 40px;
+    margin-right: 150px;
+}
+
+.menu h3{
+    margin: 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn {
+  color: black !important;
+  font-weight: bold !important;
+}
+.btn:hover{
+    color:blue !important
+}

@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+:root {
+  /* font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+
+/* src/
+│
+├── api/                    # All API calls and services
+│   ├── axiosClient.js      # Axios base instance with interceptors
+│   ├── productAPI.js
+│   ├── authAPI.js
+│   ├── orderAPI.js
+│   └── userAPI.js
+│
+├── assets/                 # Static assets (images, icons, fonts)
+│   ├── images/
+│   ├── icons/
+│   └── styles/
+│
+├── components/             # Reusable UI components
+│   ├── common/             # Buttons, Modals, Loaders, Inputs, etc.
+│   ├── layout/             # Navbar, Footer, Sidebar, etc.
+│   ├── cards/              # ProductCard, CategoryCard, etc.
+│   └── forms/              # LoginForm, CheckoutForm, etc.
+│
+├── features/               # Feature-based folders (Redux Toolkit/Context)
+│   ├── auth/
+│   │   ├── AuthSlice.js
+│   │   ├── AuthContext.js
+│   │   └── hooks.js
+│   ├── products/
+│   │   ├── ProductSlice.js
+│   │   ├── hooks.js
+│   │   └── utils.js
+│   ├── cart/
+│   │   ├── CartSlice.js
+│   │   └── hooks.js
+│   └── orders/
+│       ├── OrderSlice.js
+│       └── hooks.js
+│
+├── hooks/                  # Custom reusable hooks
+│   ├── useFetch.js
+│   ├── useAuth.js
+│   └── usePagination.js
+│
+├── pages/                  # Route-level pages
+│   ├── Home/
+│   │   ├── HomePage.jsx
+│   │   ├── components/
+│   │   └── styles.css
+│   ├── Product/
+│   │   ├── ProductListPage.jsx
+│   │   ├── ProductDetailsPage.jsx
+│   │   └── components/
+│   ├── Cart/
+│   │   └── CartPage.jsx
+│   ├── Checkout/
+│   │   └── CheckoutPage.jsx
+│   ├── Auth/
+│   │   ├── LoginPage.jsx
+│   │   ├── RegisterPage.jsx
+│   │   └── ForgotPassword.jsx
+│   └── Admin/
+│       ├── Dashboard.jsx
+│       ├── ProductManagement.jsx
+│       └── OrderManagement.jsx
+│
+├── routes/                 # React Router route configuration
+│   ├── AppRoutes.jsx
+│   └── ProtectedRoute.jsx
+│
+├── store/                  # Redux or Zustand store
+│   ├── store.js
+│   └── rootReducer.js
+│
+├── utils/                  # Helper functions, constants, formatters
+│   ├── constants.js
+│   ├── formatCurrency.js
+│   ├── validations.js
+│   └── localStorageHelper.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css */
